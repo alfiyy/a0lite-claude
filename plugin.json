@@ -1,0 +1,8 @@
+{
+  "name": "alfin/claude",
+  "title": "Claude subscription",
+  "description": "A Claude Pro/Max subscription as a provider: the sign-in, its tokens, the Messages API as Claude Code sends it",
+  "version": "0.1.0",
+  "a0lite": ">=0.16",
+  "dependencies": {"a0lite/anthropic": ""}
+}
