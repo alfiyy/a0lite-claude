@@ -14,7 +14,7 @@ An A0 Lite plugin that adds the provider `claude`: Claude models on a Claude Pro
 
 ```sh
 mkdir -p ~/.a0lite/config/.a0lite/plugins/alfin
-ln -s /home/alfin/src/local/a0lite-claude ~/.a0lite/config/.a0lite/plugins/alfin/claude
+ln -s /path/to/a0lite-claude ~/.a0lite/config/.a0lite/plugins/alfin/claude
 ```
 
 It needs the bundled plugin `a0lite/anthropic` turned on.
