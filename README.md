@@ -1,5 +1,6 @@
 # Claude subscription for A0 Lite
-
+[![A0 Lite Plugin](https://api.agent-zero.ai/lite/plugins/badge.svg?repo=alfiyy/a0lite-claude)](https://www.agent-zero.ai/p/lite/plugins/?repo=alfiyy/a0lite-claude)
+## This port was done by claude. I cannot guarantee anything. Use at your own discretion
 An A0 Lite plugin that adds the provider `claude`: Claude models on a Claude Pro/Max subscription, over the Messages API of Anthropic. Ported from the Anthropic OAuth support of [pi](https://github.com/earendil-works/pi) (`packages/ai/src/auth/oauth/anthropic.ts`, `packages/ai/src/api/anthropic-messages.ts`).
 
 ## How it works
